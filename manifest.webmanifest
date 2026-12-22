@@ -1,0 +1,21 @@
+{
+  "name": "Sigma Pi Auburn",
+  "short_name": "Sigma Pi",
+  "description": "Meals, chapter events and alerts for Sigma Pi at Auburn University.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Weekly menu", "url": "./#meals" },
+    { "name": "Chapter calendar", "url": "./#calendar" },
+    { "name": "Alerts", "url": "./#alerts" }
+  ]
+}
