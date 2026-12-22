@@ -5,6 +5,9 @@
   "id": "./",
   "start_url": "./",
   "scope": "./",
+  "related_applications": [
+    { "platform": "webapp", "url": "./manifest.webmanifest", "id": "https://dardenb.github.io/AUSPMENU/" }
+  ],
   "display": "standalone",
   "theme_color": "#ffffff",
   "background_color": "#ffffff",
